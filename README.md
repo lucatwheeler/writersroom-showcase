@@ -2,7 +2,7 @@
 
 WritersRoom is a professional screenplay editor with an integrated AI assistant that helps writers develop and revise their own work. It brings drafting, collaboration, and revision into one workspace, with screenplay-native formatting and Final Draft file exchange.
 
-**Private beta** · **Luca Wheeler, Founder & CEO** · Product and software engineering
+**Private beta** · **Luca Wheeler, Co-founder & CEO** · Product and software engineering
 
 ## Writing and revising
 
